@@ -1,0 +1,23 @@
+Origin: gcuore
+Label: NoSolarium Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: NoSolarium Flags tweak repo by gcuore. 1.0 works, 1.1 broken (Solarium unchanged).
+MD5Sum:
+ 8e0ea5df14fda6eaffb2c95ce04784d9             1023 Packages
+ a23ced7cd11a29e3ab23b9861ea4af39              582 Packages.bz2
+ 6a80b8407479a46ecceaa19d5366b503              503 Packages.gz
+ f37eed5af433d6cc81475456135410a3              564 Packages.xz
+SHA1:
+ 3ae268a4ecd5ef75f46a15a4fba97f165a700e67             1023 Packages
+ 5e9bd3c11ab760780c8560d1604527e3ffa49a43              582 Packages.bz2
+ 88dc8aac1182519f79ae4fb60d6992149ebab92c              503 Packages.gz
+ bbdeb106ce06b9a4016d9438e87f43f73882e29f              564 Packages.xz
+SHA256:
+ d65ea75d7e1dce21da2b176dc3caa60d1ad82f02492afe316735b79e4c7247c8             1023 Packages
+ 150728027ecf771b0bee6b1dbedcdfbfeaa4bdc78b5f6ffb94a32d3f3c1ab849              582 Packages.bz2
+ 0296bcb256bdc4641887487f533b3449297572dbdd152b7b93b74d1ab6ee7ca1              503 Packages.gz
+ d4f3aa499196b03781a467f22431b7e9e5210ec183c599ddd84360832ebe2417              564 Packages.xz
